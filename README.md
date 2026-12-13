@@ -1,34 +1,23 @@
-# Piril-Piril-temizlik-
-Piril Piril temizlik 
-✨ PIRIL PIRIL TEMİZLİK ✨
+✨ Pırıl Pırıl Temizlik ✨
+Temizliğin güvenilir adresi!
 
-Temizliğin Güvenilir Adresi!
+Hizmetlerimiz
+Ev Temizliği
+Evleriniz için detaylı ve titiz temizlik.
 
-🏡 Eviniz tertemiz, içiniz rahat olsun!
+Ofis Temizliği
+İş yerlerinize profesyonel temizlik.
 
-Pendik, Tuzla ve Kartal bölgelerinde profesyonel temizlik hizmeti sunuyoruz.
+Apartman Temizliği
+Ortak alanlarda düzenli temizlik.
 
-HİZMETLERİMİZ
+Hizmet Bölgelerimiz
+Pendik - Tuzla - Kartal
 
-- 🏠 Ev temizliği
-- 🏢 Ofis ve iş yeri temizliği
-- 🧹 Detaylı temizlik
-- 🪟 Cam ve mutfak temizliği
-- 🛁 Banyo ve genel alan temizliği
-- 🧽 Taşınma öncesi ve sonrası temizlik
+Bizimle İletişime Geçin
+Ücretsiz fiyat teklifi alın!
 
-NEDEN BİZİ TERCİH ETMELİSİNİZ?
+WhatsApp'tan Bize Ulaşın
+Telefon: 0530 497 16 73
 
-- Titiz ve özenli çalışma
-- Güvenilir hizmet
-- Uygun fiyat
-- Müşteri memnuniyeti
-
-📍 Hizmet Bölgelerimiz: Pendik – Tuzla – Kartal
-
-📞 HEMEN ARAYIN: 0530 497 16 73
-
-💬 WhatsApp: https://wa.me/905304971673
-
-Pırıl Pırıl Temizlik
-Eviniz bizimle ışıldasın! ✨
+Pırıl Pırıl Temizlik © 2026
